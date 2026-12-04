@@ -96,6 +96,9 @@
   .dl .card .btn { margin-top: auto; align-self: flex-start; }
   .dl .card p { margin-bottom: 18px; }
   .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: rgba(255,255,255,.1); color: var(--dim); margin-left: 6px; vertical-align: 3px; }
+  .dlcode { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 12px; margin: 0 0 14px; padding: 14px 18px; border-radius: 16px; background: rgba(61,90,254,.18); border: 1px solid rgba(143,166,255,.45); }
+  .dlcode span { color: var(--dim); font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+  .dlcode b { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 30px; letter-spacing: 3px; color: #fff; }
   code { background: rgba(255,255,255,.1); padding: 2px 8px; border-radius: 6px; font-size: 15px; word-break: break-all; }
 
   /* pricing */
@@ -227,7 +230,9 @@
       <div class="card">
         <div class="icon">🤖</div>
         <h3>Android and Android TV</h3>
-        <p>For phones, tablets, Android TV, Google TV and TV boxes. On a TV, use the <b>Downloader</b> app and enter:<br><code id="apkUrl"></code></p>
+        <p>For phones, tablets, Android TV, Google TV, Fire TV and TV boxes.</p>
+        <div class="dlcode"><span>Downloader code</span><b>9141688</b></div>
+        <p class="dlhow">On a TV: install the free <b>Downloader</b> app, type <b>9141688</b> and press <b>Go</b> – the app downloads and installs. You can also use <code>aftv.news/9141688</code> or <code id="apkUrl"></code>.</p>
         <a class="btn blue" id="apkLink" href="#">Download APK</a>
       </div>
       <div class="card">

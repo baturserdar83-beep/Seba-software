@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>Seba IPTV Player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="v-home">
+<div id="stage">
+  <div id="bg"></div>
+
+  <!-- top bar (shared by all screens) -->
+  <div id="top">
+    <img id="logo" src="img/logo.png" alt="">
+    <div id="brand">
+      <div id="appName">Seba IPTV Player</div>
+      <div id="licChip" class="chip">...</div>
+    </div>
+    <div id="topRight"></div>
+  </div>
+
+  <!-- ============ HOME ============ -->
+  <div id="vHome" class="view">
+    <div id="tiles"></div>
+    <div id="hActs"></div>
+    <div id="hCont" class="panel">
+      <div class="label" id="hcLabel">CONTINUE WATCHING</div>
+      <div id="hcRow" class="hscroll"></div>
+      <div id="hcEmpty" class="dim"></div>
+    </div>
+    <div id="hInfo" class="panel">
+      <div class="label" id="hiLabel">PLAYLIST</div>
+      <div id="hiName"></div>
+      <div id="hiCounts" class="dim"></div>
+      <div id="hiExp"></div>
+      <div id="hiUpd" class="dim"></div>
+    </div>
+  </div>
+
+  <!-- ============ LIVE TV ============ -->
+  <div id="vLive" class="view">
+    <div id="side" class="panel">
+      <div class="label" id="grpLabel">GROUPS</div>
+      <div id="groupList" class="scroll"></div>
+    </div>
+    <div id="chPanel" class="panel">
+      <div class="panelHead">
+        <div class="label" id="chTitle">CHANNELS</div>
+        <div id="chCount" class="dim"></div>
+      </div>
+      <div id="list" class="f vlist"></div>
+      <div id="chEmpty" class="empty"></div>
+      <div id="hints"></div>
+    </div>
+    <div id="plPanel" class="panel">
+      <div class="label" id="plLabel">PLAYER</div>
+      <div id="pvBox"><div id="pvHint"></div><div id="pvErr"></div></div>
+      <div id="pvTitle"></div>
+      <div id="pvSub" class="dim"></div>
+      <div id="pvRes"></div>
+      <div class="label" id="guideLabel" style="margin-top:18px">PROGRAM GUIDE</div>
+      <div id="guide"></div>
+    </div>
+  </div>
+
+  <!-- ============ MOVIES (groups + poster grid) ============ -->
+  <div id="vMovies" class="view">
+    <div id="mSide" class="panel">
+      <div class="label" id="mgLabel">GROUPS</div>
+      <div id="mGroups" class="scroll"></div>
+    </div>
+    <div id="mPanel" class="panel">
+      <div class="panelHead">
+        <div class="label" id="mTitle">ALL MOVIES</div>
+        <div id="mCount" class="dim"></div>
+      </div>
+      <div id="mInfo"><div id="mName"></div><div id="mMeta" class="dim"></div></div>
+      <div id="grid" class="f"></div>
+      <div id="mEmpty" class="empty"></div>
+    </div>
+  </div>
+
+  <!-- ============ SERIES (shelves) ============ -->
+  <div id="vShelf" class="view">
+    <div id="hero">
+      <div id="heroImg"></div>
+      <div id="heroShade"></div>
+      <div id="heroTxt">
+        <div id="heroKind" class="label"></div>
+        <div id="heroTitle"></div>
+        <div id="heroMeta"></div>
+        <div id="heroHint" class="dim"></div>
+      </div>
+    </div>
+    <div id="shelf" class="f"></div>
+    <div id="shelfEmpty" class="empty"></div>
+  </div>
+
+  <!-- ============ ONE SERIES (seasons + episodes) ============ -->
+  <div id="vSeries" class="view">
+    <div id="sdBack"></div>
+    <div id="sdShade"></div>
+    <div id="sdPoster" class="pst"><div class="ph"></div><img alt=""></div>
+    <div id="sdInfo">
+      <div id="sdTitle"></div>
+      <div id="sdMeta" class="dim"></div>
+    </div>
+    <div id="sdSeasons" class="hscroll"></div>
+    <div id="epList" class="f vlist"></div>
+    <div id="sdHints" class="dim"></div>
+  </div>
+
+  <!-- the one video element; preview box (Live TV) or full screen -->
+  <video id="vid" playsinline></video>
+  <div id="liveBadge">LIVE</div>
+  <div id="spinner"></div>
+
+  <!-- full-screen info -->
+  <div id="osd"></div>
+  <div id="fsBar">
+    <div id="fsName"></div>
+    <div id="fsNow" class="dim"></div>
+    <div id="fsProg"><div id="fsProgFill"></div></div>
+    <div id="fsCtl"></div>
+    <div id="fsHints" class="dim"></div>
+  </div>
+  <div id="numBox"></div>
+
+  <div id="modal"><div id="modalCard"></div></div>
+  <div id="busy"><div class="card">
+    <div id="busyTitle"></div>
+    <div class="bar"><div id="busyFill"></div></div>
+    <div id="busyText"></div>
+    <div id="busyTime" class="dim"></div>
+    <div class="row right"><div class="btn f" id="busyCancel">Cancel</div></div>
+  </div></div>
+  <div id="toast"></div>
+  <div id="splash"><div id="spBox"><img src="img/logo.png" alt=""><div id="spName">Seba IPTV Player</div><div id="spStatus"></div><div class="bar"><div class="indet"></div></div></div></div>
+  <div id="saver"><div id="svBox"><img src="img/logo.png" alt=""><div id="svClock"></div><div id="svName">Seba IPTV Player</div></div></div>
+</div>
+<script src="qr.js"></script>
+<script src="license.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
